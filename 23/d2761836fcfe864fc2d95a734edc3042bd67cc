@@ -1,0 +1,14 @@
+ERCS/erc-8480.md
+  h_10ba6783afe110 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "23d2761836fcfe864fc2d95a734edc3042bd67cc",
+  "prompts": {},
+  "humans": {
+    "h_10ba6783afe110": {
+      "author": "supu <supu.tt@ant-intl.com>"
+    }
+  }
+}
